@@ -1,0 +1,32 @@
+synthval.metrics.MSSSIMMetric
+=============================
+
+.. py:class:: synthval.metrics.MSSSIMMetric(data_range = 1.0)
+
+   Similarity Metric computing the mean Multi-Scale SSIM (MS-SSIM)
+   between paired images loaded from file paths.
+
+   Note: This metric requires image file paths, not feature vectors.
+
+
+   .. py:method:: _load_image_as_array(image_path)
+      :staticmethod:
+
+
+      Load image and convert to numpy array normalized to [0, 1].
+
+
+
+   .. py:method:: calculate_from_paths(real_image_paths, synth_image_paths)
+
+      Calculate MS-SSIM between pairs of images.
+
+      :param real_image_paths: List of paths to real images.
+      :type real_image_paths: List[str]
+      :param synth_image_paths: List of paths to synthetic images.
+      :type synth_image_paths: List[str]
+
+      :returns: Mean MS-SSIM across all image pairs.
+      :rtype: numpy.ndarray
+
+

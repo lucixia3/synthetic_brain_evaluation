@@ -1,0 +1,39 @@
+synthval.metrics.VendiScore
+===========================
+
+.. py:class:: synthval.metrics.VendiScore(normalize = True)
+
+   Bases: :py:obj:`SimilarityMetric`
+
+
+   Similarity Metric computing the Vendi Score, which measures the diversity
+   of a set of samples based on the eigenvalue spectrum of the Gram matrix.
+
+   The Vendi Score is useful for evaluating the diversity of synthetic samples
+   relative to real samples. Higher scores indicate greater diversity.
+
+   .. attribute:: normalize
+
+      Whether to normalize features before computing the metric (default: True).
+
+      :type: bool, Optional
+
+   .. rubric:: References
+
+   Gidi, T., Heyes, R., Lakshminarayanan, B., & Jenik, R. (2022)
+   The Vendi Score: A Diversity Evaluation Metric for Machine Learning.
+
+
+   .. py:method:: calculate(real_dist_df, synth_dist_df)
+
+      Compute the Vendi Score for synthetic samples compared to real samples.
+
+      :param real_dist_df: Set of samples representing distribution real_dist.
+      :type real_dist_df: pandas.DataFrame
+      :param synth_dist_df: Set of samples representing distribution synth_dist.
+      :type synth_dist_df: pandas.DataFrame
+
+      :returns: A numpy array containing the Vendi Score for synthetic samples.
+      :rtype: numpy.ndarray
+
+

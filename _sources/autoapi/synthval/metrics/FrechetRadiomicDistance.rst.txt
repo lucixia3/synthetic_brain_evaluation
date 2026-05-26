@@ -1,0 +1,51 @@
+synthval.metrics.FrechetRadiomicDistance
+========================================
+
+.. py:class:: synthval.metrics.FrechetRadiomicDistance(eps = 1e-06, normalize = True)
+
+   Bases: :py:obj:`SimilarityMetric`
+
+
+   Similarity Metric that computes the Frechet Radiomic Distance (FRD) between two distributions
+   by comparing their means and covariances, specifically designed for radiomic features.
+
+   The Frechet Radiomic Distance extends the Frechet distance concept to radiomic feature spaces,
+   providing a comprehensive measure of the distance between real and synthetic radiomic feature
+   distributions. This metric is particularly useful for evaluating the quality of synthetically
+   generated medical images based on their radiomic characteristics.
+
+   .. attribute:: eps
+
+      Small offset added to the covariance matrices to handle numerical issues such as matrix singularity
+      (default: 1e-6).
+
+      :type: float, Optional
+
+   .. attribute:: normalize
+
+      Whether to normalize features before computing the metric (default: True).
+
+      :type: bool, Optional
+
+   .. rubric:: References
+
+   Vallières, M., Zwanenburg, A., Buda, A., et al. - The Importance of Standardization for Radiomic
+   Studies - Radiotherapy and Oncology, 2015.
+   Heusel, M., Ramsauer, H., Unterthiner, T., et al. - GANs Trained by a Two Time-Scale Update Rule
+   Converge to a Local Nash Equilibrium - Neural Information Processing Systems, 2016.
+
+
+   .. py:method:: calculate(real_dist_df, synth_dist_df)
+
+      Compute the Frechet Radiomic Distance between two distributions by comparing the mean and covariance
+      of the radiomic features provided.
+
+      :param real_dist_df: Set of samples representing distribution real_dist (real radiomic features).
+      :type real_dist_df: pandas.DataFrame
+      :param synth_dist_df: Set of samples representing distribution synth_dist (synthetic radiomic features).
+      :type synth_dist_df: pandas.DataFrame
+
+      :returns: A numpy array containing the Frechet Radiomic Distance.
+      :rtype: numpy.ndarray
+
+

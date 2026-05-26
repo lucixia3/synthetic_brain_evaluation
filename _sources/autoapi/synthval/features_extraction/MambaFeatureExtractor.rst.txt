@@ -1,0 +1,27 @@
+synthval.features_extraction.MambaFeatureExtractor
+==================================================
+
+.. py:class:: synthval.features_extraction.MambaFeatureExtractor(model_id)
+
+   Bases: :py:obj:`FeatureExtractor`
+
+
+   Feature extractor using models from the HuggingFace MambaVision family
+   (https://huggingface.co/collections/nvidia/mambavision-66943871a6b36c9e78b327d3).
+
+   Note: MambaVision models require a CUDA-enabled environment and the installation of specific packages.
+   To use these models as feature extractors, users must have CUDA installed and install the necessary
+   packages by running `pip install mambavision`.
+
+
+   .. py:method:: batch_feature_extraction(images)
+
+      Extract features from a batch of images using the HuggingFace MambaVision model.
+
+      :param images: List of PIL images to extract features from.
+      :type images: List[PIL.Image.Image]
+
+      :returns: A NumPy array where each row corresponds to the feature vector of an image.
+      :rtype: numpy.ndarray
+
+

@@ -1,0 +1,45 @@
+synthval.metrics.FrechetRadiomicsDistanceFromFolders
+====================================================
+
+.. py:class:: synthval.metrics.FrechetRadiomicsDistanceFromFolders(parallelize = True, force_compute_fresh = False)
+
+   Compute Frechet Radiomics Distance directly from image folders.
+
+   This class integrates with the frd-score package to compute FRD by:
+   1. Extracting radiomic features from images in each folder
+   2. Computing Frechet distance between radiomic feature distributions
+   3. Returning the log-transformed distance
+
+   This is an image-based approach (not feature-vector based) that works
+   directly on image folders.
+
+   .. attribute:: parallelize
+
+      Whether to parallelize radiomics extraction (default: True).
+
+      :type: bool, Optional
+
+   .. attribute:: force_compute_fresh
+
+      Whether to recompute radiomics even if already cached (default: False).
+
+      :type: bool, Optional
+
+   .. rubric:: References
+
+   Based on the frd-score package: https://github.com/RichardObi/frd-score
+
+
+   .. py:method:: calculate_from_folders(image_folder1, image_folder2)
+
+      Compute FRD between two image folders using radiomic features.
+
+      :param image_folder1: Path to the first image folder (real images).
+      :type image_folder1: str
+      :param image_folder2: Path to the second image folder (synthetic images).
+      :type image_folder2: str
+
+      :returns: The log-transformed Frechet Radiomics Distance.
+      :rtype: numpy.ndarray
+
+

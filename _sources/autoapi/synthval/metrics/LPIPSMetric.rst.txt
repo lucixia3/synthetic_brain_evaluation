@@ -1,0 +1,32 @@
+synthval.metrics.LPIPSMetric
+============================
+
+.. py:class:: synthval.metrics.LPIPSMetric(net = 'alex', device = None)
+
+   Similarity Metric computing the mean LPIPS perceptual distance
+   between paired images loaded from file paths.
+
+   Note: This metric requires image file paths, not feature vectors.
+
+
+   .. py:method:: _load_image_as_array(image_path)
+      :staticmethod:
+
+
+      Load image and convert to numpy array normalized to [0, 1].
+
+
+
+   .. py:method:: calculate_from_paths(real_image_paths, synth_image_paths)
+
+      Calculate LPIPS between pairs of images.
+
+      :param real_image_paths: List of paths to real images.
+      :type real_image_paths: List[str]
+      :param synth_image_paths: List of paths to synthetic images.
+      :type synth_image_paths: List[str]
+
+      :returns: Mean LPIPS distance across all image pairs.
+      :rtype: numpy.ndarray
+
+

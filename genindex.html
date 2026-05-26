@@ -1,0 +1,683 @@
+
+<!DOCTYPE html>
+
+
+<html lang="en" data-content_root="./" >
+
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Index &#8212; SynthVal 0.01a documentation</title>
+  
+  
+  
+  <script data-cfasync="false">
+    document.documentElement.dataset.mode = localStorage.getItem("mode") || "";
+    document.documentElement.dataset.theme = localStorage.getItem("theme") || "";
+  </script>
+  <!--
+    this give us a css class that will be invisible only if js is disabled
+  -->
+  <noscript>
+    <style>
+      .pst-js-only { display: none !important; }
+
+    </style>
+  </noscript>
+  
+  <!-- Loaded before other Sphinx assets -->
+  <link href="_static/styles/theme.css?digest=0790524f97105ba85085" rel="stylesheet" />
+<link href="_static/styles/pydata-sphinx-theme.css?digest=0790524f97105ba85085" rel="stylesheet" />
+
+    <link rel="stylesheet" type="text/css" href="_static/pygments.css?v=8f2a1f02" />
+    <link rel="stylesheet" type="text/css" href="_static/graphviz.css?v=4ae1632d" />
+  
+  <!-- So that users can add custom icons -->
+  <script defer src="_static/scripts/fontawesome.js?digest=0790524f97105ba85085"></script>
+  <!-- Pre-loaded scripts that we'll load fully later -->
+  <link rel="preload" as="script" href="_static/scripts/bootstrap.js?digest=0790524f97105ba85085" />
+<link rel="preload" as="script" href="_static/scripts/pydata-sphinx-theme.js?digest=0790524f97105ba85085" />
+
+    <script src="_static/documentation_options.js?v=db5ad67a"></script>
+    <script src="_static/doctools.js?v=fd6eb6e6"></script>
+    <script src="_static/sphinx_highlight.js?v=6ffebe34"></script>
+    <script>DOCUMENTATION_OPTIONS.pagename = 'genindex';</script>
+    <script>DOCUMENTATION_OPTIONS.search_as_you_type = false;</script>
+    <link rel="index" title="Index" href="#" />
+    <link rel="search" title="Search" href="search.html" />
+  <meta name="viewport" content="width=device-width, initial-scale=1"/>
+  <meta name="docsearch:language" content="en"/>
+  <meta name="docsearch:version" content="" />
+  
+    
+    <script src="_static/searchtools.js"></script>
+    <script src="_static/language_data.js"></script>
+    <script src="searchindex.js"></script>
+  
+  </head>
+  <body data-default-mode="">
+  
+  
+  <div id="pst-skip-link" class="skip-link d-print-none"><a href="#main-content">Skip to main content</a></div>
+
+  
+  <div id="pst-scroll-pixel-helper"></div>
+  
+  <button type="button" class="btn rounded-pill" id="pst-back-to-top">
+    <i class="fa-solid fa-arrow-up"></i>Back to top</button>
+  
+  
+  
+  
+  <dialog id="pst-search-dialog">
+    
+<form class="bd-search d-flex align-items-center"
+      action="search.html"
+      method="get">
+  <i class="fa-solid fa-magnifying-glass"></i>
+  <input type="search"
+         class="form-control"
+         name="q"
+         placeholder="Search the docs ..."
+         aria-label="Search the docs ..."
+         autocomplete="off"
+         autocorrect="off"
+         autocapitalize="off"
+         spellcheck="false"/>
+  <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd>K</kbd></span>
+</form>
+  </dialog>
+
+  <div class="pst-async-banner-revealer d-none">
+  <aside id="bd-header-version-warning" class="d-none d-print-none" aria-label="Version warning"></aside>
+</div>
+
+  
+    <header id="pst-header" class="bd-header navbar navbar-expand-lg bd-navbar d-print-none">
+<div class="bd-header__inner bd-page-width">
+  <button class="pst-navbar-icon sidebar-toggle primary-toggle" aria-label="Site navigation">
+    <span class="fa-solid fa-bars"></span>
+  </button>
+  
+  
+  <div class="col-lg-3 navbar-header-items__start">
+    
+      <div class="navbar-item">
+
+  
+    
+  
+
+<a class="navbar-brand logo" href="index.html">
+  
+  
+  
+  
+  
+  
+    <p class="title logo__title">SynthVal 0.01a documentation</p>
+  
+</a></div>
+    
+  </div>
+  
+  <div class="col-lg-9 navbar-header-items">
+    
+    <div class="me-auto navbar-header-items__center">
+      
+        <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="autoapi/index.html">
+    API Reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+      
+    </div>
+    
+    
+    <div class="navbar-header-items__end">
+      
+        <div class="navbar-item navbar-persistent--container">
+          
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+        </div>
+      
+      
+        <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+      
+    </div>
+    
+  </div>
+  
+  
+    <div class="navbar-persistent--mobile">
+
+<button class="btn search-button-field search-button__button pst-js-only" title="Search" aria-label="Search" data-bs-placement="bottom" data-bs-toggle="tooltip">
+ <i class="fa-solid fa-magnifying-glass"></i>
+ <span class="search-button__default-text">Search</span>
+ <span class="search-button__kbd-shortcut"><kbd class="kbd-shortcut__modifier">Ctrl</kbd>+<kbd class="kbd-shortcut__modifier">K</kbd></span>
+</button>
+    </div>
+  
+
+  
+</div>
+
+    </header>
+  
+
+  <div class="bd-container">
+    <div class="bd-container__inner bd-page-width">
+      
+      
+      
+        
+      
+      <dialog id="pst-primary-sidebar-modal"></dialog>
+      <div id="pst-primary-sidebar" class="bd-sidebar-primary bd-sidebar hide-on-wide">
+        
+
+  
+  <div class="sidebar-header-items sidebar-primary__section">
+    
+    
+      <div class="sidebar-header-items__center">
+        
+          
+          
+            <div class="navbar-item">
+<nav>
+  <ul class="bd-navbar-elements navbar-nav">
+    
+<li class="nav-item ">
+  <a class="nav-link nav-internal" href="autoapi/index.html">
+    API Reference
+  </a>
+</li>
+
+  </ul>
+</nav></div>
+          
+        
+      </div>
+    
+    
+    
+      <div class="sidebar-header-items__end">
+        
+          <div class="navbar-item">
+
+<div class="theme-switch-container dropdown pst-js-only" data-bs-toggle="tooltip" data-bs-placement="bottom" title="Color mode">
+  <button class="btn btn-sm nav-link pst-navbar-icon theme-switch-button dropdown-toggle" aria-label="Color mode" data-bs-toggle="dropdown">
+    <i class="theme-switch fa-solid fa-sun fa-lg fa-fw" data-mode="light" title="Light"></i>
+    <i class="theme-switch fa-solid fa-moon fa-lg fa-fw" data-mode="dark" title="Dark"></i>
+    <i class="theme-switch fa-solid fa-circle-half-stroke fa-lg fa-fw" data-mode="auto" title="System Settings"></i>
+  </button>
+  <ul class="dropdown-menu dropdown-menu-end">
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="auto"><i class="fa-solid fa-circle-half-stroke fa-lg fa-fw me-1"></i>System Settings</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="light"><i class="fa-solid fa-sun fa-lg fa-fw me-1"></i>Light</button></li>
+    <li><button class="dropdown-item d-flex align-items-center theme-change-button" data-mode="dark"><i class="fa-solid fa-moon fa-lg fa-fw me-1"></i>Dark</button></li>
+  </ul>
+</div></div>
+        
+      </div>
+    
+  </div>
+  
+  
+  <div class="sidebar-primary-items__end sidebar-primary__section">
+      <div class="sidebar-primary-item">
+<div id="ethical-ad-placement"
+      class="flat"
+      data-ea-publisher="readthedocs"
+      data-ea-type="readthedocs-sidebar"
+      data-ea-manual="true">
+</div></div>
+  </div>
+
+
+      </div>
+      
+      <main id="main-content" class="bd-main" role="main">
+        
+        
+          <div class="bd-content">
+            <div class="bd-article-container">
+              
+              <div class="bd-header-article d-print-none"></div>
+              
+              
+              
+                
+<div id="searchbox"></div>
+                <article class="bd-article">
+                  
+
+<h1 id="index">Index</h1>
+
+<div class="genindex-jumpbox">
+ <a href="#_"><strong>_</strong></a>
+ | <a href="#B"><strong>B</strong></a>
+ | <a href="#C"><strong>C</strong></a>
+ | <a href="#D"><strong>D</strong></a>
+ | <a href="#E"><strong>E</strong></a>
+ | <a href="#F"><strong>F</strong></a>
+ | <a href="#G"><strong>G</strong></a>
+ | <a href="#M"><strong>M</strong></a>
+ | <a href="#N"><strong>N</strong></a>
+ | <a href="#P"><strong>P</strong></a>
+ | <a href="#R"><strong>R</strong></a>
+ | <a href="#S"><strong>S</strong></a>
+ | <a href="#T"><strong>T</strong></a>
+ 
+</div>
+<h2 id="_">_</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/PRScores.html#synthval.metrics.PRScores.__compute_distances">__compute_distances() (synthval.metrics.PRScores static method)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/LPIPSMetric.html#synthval.metrics.LPIPSMetric._load_image_as_array">_load_image_as_array() (synthval.metrics.LPIPSMetric static method)</a>
+
+      <ul>
+        <li><a href="autoapi/synthval/metrics/MSSSIMMetric.html#synthval.metrics.MSSSIMMetric._load_image_as_array">(synthval.metrics.MSSSIMMetric static method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/PSNRMetric.html#synthval.metrics.PSNRMetric._load_image_as_array">(synthval.metrics.PSNRMetric static method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/SSIMMetric.html#synthval.metrics.SSIMMetric._load_image_as_array">(synthval.metrics.SSIMMetric static method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="B">B</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/features_extraction/DinoV2FeatureExtractor.html#synthval.features_extraction.DinoV2FeatureExtractor.batch_feature_extraction">batch_feature_extraction() (synthval.features_extraction.DinoV2FeatureExtractor method)</a>
+
+      <ul>
+        <li><a href="autoapi/synthval/features_extraction/FeatureExtractor.html#synthval.features_extraction.FeatureExtractor.batch_feature_extraction">(synthval.features_extraction.FeatureExtractor method)</a>
+</li>
+        <li><a href="autoapi/synthval/features_extraction/InceptionExtractor.html#synthval.features_extraction.InceptionExtractor.batch_feature_extraction">(synthval.features_extraction.InceptionExtractor method)</a>
+</li>
+        <li><a href="autoapi/synthval/features_extraction/MambaFeatureExtractor.html#synthval.features_extraction.MambaFeatureExtractor.batch_feature_extraction">(synthval.features_extraction.MambaFeatureExtractor method)</a>
+</li>
+        <li><a href="autoapi/synthval/features_extraction/RadDinoFeatureExtractor.html#synthval.features_extraction.RadDinoFeatureExtractor.batch_feature_extraction">(synthval.features_extraction.RadDinoFeatureExtractor method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="C">C</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/EnergyDistance.html#synthval.metrics.EnergyDistance.calculate">calculate() (synthval.metrics.EnergyDistance method)</a>
+
+      <ul>
+        <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric.calculate">(synthval.metrics.FCNNAccuracyMetric method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/FrechetDistance.html#synthval.metrics.FrechetDistance.calculate">(synthval.metrics.FrechetDistance method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/FrechetRadiomicDistance.html#synthval.metrics.FrechetRadiomicDistance.calculate">(synthval.metrics.FrechetRadiomicDistance method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/InceptionScore.html#synthval.metrics.InceptionScore.calculate">(synthval.metrics.InceptionScore method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/KernelDistance.html#synthval.metrics.KernelDistance.calculate">(synthval.metrics.KernelDistance method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/KLDivergenceEstimation.html#synthval.metrics.KLDivergenceEstimation.calculate">(synthval.metrics.KLDivergenceEstimation method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/MeanMahalanobisDistance.html#synthval.metrics.MeanMahalanobisDistance.calculate">(synthval.metrics.MeanMahalanobisDistance method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/PRScores.html#synthval.metrics.PRScores.calculate">(synthval.metrics.PRScores method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/SimilarityMetric.html#synthval.metrics.SimilarityMetric.calculate">(synthval.metrics.SimilarityMetric method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/VendiScore.html#synthval.metrics.VendiScore.calculate">(synthval.metrics.VendiScore method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/WassersteinDistance.html#synthval.metrics.WassersteinDistance.calculate">(synthval.metrics.WassersteinDistance method)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FrechetRadiomicsDistanceFromFolders.html#synthval.metrics.FrechetRadiomicsDistanceFromFolders.calculate_from_folders">calculate_from_folders() (synthval.metrics.FrechetRadiomicsDistanceFromFolders method)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/LPIPSMetric.html#synthval.metrics.LPIPSMetric.calculate_from_paths">calculate_from_paths() (synthval.metrics.LPIPSMetric method)</a>
+
+      <ul>
+        <li><a href="autoapi/synthval/metrics/MSSSIMMetric.html#synthval.metrics.MSSSIMMetric.calculate_from_paths">(synthval.metrics.MSSSIMMetric method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/PSNRMetric.html#synthval.metrics.PSNRMetric.calculate_from_paths">(synthval.metrics.PSNRMetric method)</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/SSIMMetric.html#synthval.metrics.SSIMMetric.calculate_from_paths">(synthval.metrics.SSIMMetric method)</a>
+</li>
+      </ul></li>
+      <li><a href="autoapi/synthval/metrics/PRScores.html#synthval.metrics.PRScores.col_batch_size">col_batch_size (synthval.metrics.PRScores attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="D">D</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/configs/index.html#synthval.configs.DEFAULT_NETWORK_PARAMS">DEFAULT_NETWORK_PARAMS (in module synthval.configs)</a>
+</li>
+      <li><a href="autoapi/synthval/configs/index.html#synthval.configs.DEFAULT_TESTING_PARAMS">DEFAULT_TESTING_PARAMS (in module synthval.configs)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/configs/index.html#synthval.configs.DEFAULT_TRAINING_PARAMS">DEFAULT_TRAINING_PARAMS (in module synthval.configs)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/KLDivergenceEstimation.html#synthval.metrics.KLDivergenceEstimation.drop_duplicates">drop_duplicates (synthval.metrics.KLDivergenceEstimation attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="E">E</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FrechetDistance.html#synthval.metrics.FrechetDistance.eps">eps (synthval.metrics.FrechetDistance attribute)</a>
+
+      <ul>
+        <li><a href="autoapi/synthval/metrics/FrechetRadiomicDistance.html#synthval.metrics.FrechetRadiomicDistance.eps">(synthval.metrics.FrechetRadiomicDistance attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="F">F</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FrechetRadiomicsDistanceFromFolders.html#synthval.metrics.FrechetRadiomicsDistanceFromFolders.force_compute_fresh">force_compute_fresh (synthval.metrics.FrechetRadiomicsDistanceFromFolders attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="G">G</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/features_extraction/FeatureExtractor.html#synthval.features_extraction.FeatureExtractor.get_features_df">get_features_df() (synthval.features_extraction.FeatureExtractor method)</a>
+</li>
+      <li><a href="autoapi/synthval/utilities/index.html#synthval.utilities.get_pil_image">get_pil_image() (in module synthval.utilities)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/utilities/index.html#synthval.utilities.get_stream_logger">get_stream_logger() (in module synthval.utilities)</a>
+</li>
+      <li><a href="autoapi/synthval/features_extraction/FeatureExtractor.html#synthval.features_extraction.FeatureExtractor.group_feature_extraction">group_feature_extraction() (synthval.features_extraction.FeatureExtractor method)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="M">M</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/KernelDistance.html#synthval.metrics.KernelDistance.max_samples">max_samples (synthval.metrics.KernelDistance attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/KernelDistance.html#synthval.metrics.KernelDistance.max_subset_size">max_subset_size (synthval.metrics.KernelDistance attribute)</a>
+</li>
+      <li>
+    module
+
+      <ul>
+        <li><a href="autoapi/synthval/index.html#module-synthval">synthval</a>
+</li>
+        <li><a href="autoapi/synthval/configs/index.html#module-synthval.configs">synthval.configs</a>
+</li>
+        <li><a href="autoapi/synthval/features_extraction/index.html#module-synthval.features_extraction">synthval.features_extraction</a>
+</li>
+        <li><a href="autoapi/synthval/metrics/index.html#module-synthval.metrics">synthval.metrics</a>
+</li>
+        <li><a href="autoapi/synthval/utilities/index.html#module-synthval.utilities">synthval.utilities</a>
+</li>
+      </ul></li>
+  </ul></td>
+</tr></table>
+
+<h2 id="N">N</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric.network_params">network_params (synthval.metrics.FCNNAccuracyMetric attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FrechetRadiomicDistance.html#synthval.metrics.FrechetRadiomicDistance.normalize">normalize (synthval.metrics.FrechetRadiomicDistance attribute)</a>
+
+      <ul>
+        <li><a href="autoapi/synthval/metrics/VendiScore.html#synthval.metrics.VendiScore.normalize">(synthval.metrics.VendiScore attribute)</a>
+</li>
+      </ul></li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/PRScores.html#synthval.metrics.PRScores.num_nearest_n">num_nearest_n (synthval.metrics.PRScores attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/InceptionScore.html#synthval.metrics.InceptionScore.num_splits">num_splits (synthval.metrics.InceptionScore attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/KernelDistance.html#synthval.metrics.KernelDistance.num_subsets">num_subsets (synthval.metrics.KernelDistance attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="P">P</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FrechetRadiomicsDistanceFromFolders.html#synthval.metrics.FrechetRadiomicsDistanceFromFolders.parallelize">parallelize (synthval.metrics.FrechetRadiomicsDistanceFromFolders attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="R">R</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric.rng_seed">rng_seed (synthval.metrics.FCNNAccuracyMetric attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/PRScores.html#synthval.metrics.PRScores.row_batch_size">row_batch_size (synthval.metrics.PRScores attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="S">S</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li>
+    synthval
+
+      <ul>
+        <li><a href="autoapi/synthval/index.html#module-synthval">module</a>
+</li>
+      </ul></li>
+      <li>
+    synthval.configs
+
+      <ul>
+        <li><a href="autoapi/synthval/configs/index.html#module-synthval.configs">module</a>
+</li>
+      </ul></li>
+      <li>
+    synthval.features_extraction
+
+      <ul>
+        <li><a href="autoapi/synthval/features_extraction/index.html#module-synthval.features_extraction">module</a>
+</li>
+      </ul></li>
+      <li><a href="autoapi/synthval/features_extraction/DinoV2FeatureExtractor.html#synthval.features_extraction.DinoV2FeatureExtractor">synthval.features_extraction.DinoV2FeatureExtractor (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/features_extraction/FeatureExtractor.html#synthval.features_extraction.FeatureExtractor">synthval.features_extraction.FeatureExtractor (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/features_extraction/InceptionExtractor.html#synthval.features_extraction.InceptionExtractor">synthval.features_extraction.InceptionExtractor (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/features_extraction/MambaFeatureExtractor.html#synthval.features_extraction.MambaFeatureExtractor">synthval.features_extraction.MambaFeatureExtractor (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/features_extraction/RadDinoFeatureExtractor.html#synthval.features_extraction.RadDinoFeatureExtractor">synthval.features_extraction.RadDinoFeatureExtractor (built-in class)</a>
+</li>
+      <li>
+    synthval.metrics
+
+      <ul>
+        <li><a href="autoapi/synthval/metrics/index.html#module-synthval.metrics">module</a>
+</li>
+      </ul></li>
+      <li><a href="autoapi/synthval/metrics/EnergyDistance.html#synthval.metrics.EnergyDistance">synthval.metrics.EnergyDistance (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric">synthval.metrics.FCNNAccuracyMetric (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FrechetDistance.html#synthval.metrics.FrechetDistance">synthval.metrics.FrechetDistance (built-in class)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/metrics/FrechetRadiomicDistance.html#synthval.metrics.FrechetRadiomicDistance">synthval.metrics.FrechetRadiomicDistance (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FrechetRadiomicsDistanceFromFolders.html#synthval.metrics.FrechetRadiomicsDistanceFromFolders">synthval.metrics.FrechetRadiomicsDistanceFromFolders (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/InceptionScore.html#synthval.metrics.InceptionScore">synthval.metrics.InceptionScore (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/KernelDistance.html#synthval.metrics.KernelDistance">synthval.metrics.KernelDistance (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/KLDivergenceEstimation.html#synthval.metrics.KLDivergenceEstimation">synthval.metrics.KLDivergenceEstimation (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/LPIPSMetric.html#synthval.metrics.LPIPSMetric">synthval.metrics.LPIPSMetric (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/MeanMahalanobisDistance.html#synthval.metrics.MeanMahalanobisDistance">synthval.metrics.MeanMahalanobisDistance (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/MSSSIMMetric.html#synthval.metrics.MSSSIMMetric">synthval.metrics.MSSSIMMetric (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/PRScores.html#synthval.metrics.PRScores">synthval.metrics.PRScores (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/PSNRMetric.html#synthval.metrics.PSNRMetric">synthval.metrics.PSNRMetric (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/SimilarityMetric.html#synthval.metrics.SimilarityMetric">synthval.metrics.SimilarityMetric (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/SSIMMetric.html#synthval.metrics.SSIMMetric">synthval.metrics.SSIMMetric (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/VendiScore.html#synthval.metrics.VendiScore">synthval.metrics.VendiScore (built-in class)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/WassersteinDistance.html#synthval.metrics.WassersteinDistance">synthval.metrics.WassersteinDistance (built-in class)</a>
+</li>
+      <li>
+    synthval.utilities
+
+      <ul>
+        <li><a href="autoapi/synthval/utilities/index.html#module-synthval.utilities">module</a>
+</li>
+      </ul></li>
+      <li><a href="autoapi/synthval/utilities/FeaturesDataset.html#synthval.utilities.FeaturesDataset">synthval.utilities.FeaturesDataset (built-in class)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+<h2 id="T">T</h2>
+<table style="width: 100%" class="indextable genindextable"><tr>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/utilities/FeaturesDataset.html#synthval.utilities.FeaturesDataset.test_df">test_df (synthval.utilities.FeaturesDataset attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric.test_percentage">test_percentage (synthval.metrics.FCNNAccuracyMetric attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric.testing_params">testing_params (synthval.metrics.FCNNAccuracyMetric attribute)</a>
+</li>
+  </ul></td>
+  <td style="width: 33%; vertical-align: top;"><ul>
+      <li><a href="autoapi/synthval/utilities/FeaturesDataset.html#synthval.utilities.FeaturesDataset.train_df">train_df (synthval.utilities.FeaturesDataset attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/utilities/FeaturesDataset.html#synthval.utilities.FeaturesDataset.train_mode">train_mode (synthval.utilities.FeaturesDataset attribute)</a>
+</li>
+      <li><a href="autoapi/synthval/metrics/FCNNAccuracyMetric.html#synthval.metrics.FCNNAccuracyMetric.training_params">training_params (synthval.metrics.FCNNAccuracyMetric attribute)</a>
+</li>
+  </ul></td>
+</tr></table>
+
+
+
+                </article>
+              
+              
+              
+              
+              
+                <footer class="prev-next-footer d-print-none">
+                  
+<div class="prev-next-area">
+</div>
+                </footer>
+              
+            </div>
+            
+            
+              
+            
+          </div>
+          <footer class="bd-footer-content">
+            
+          </footer>
+        
+      </main>
+    </div>
+  </div>
+  
+  <!-- Scripts loaded after <body> so the DOM is not blocked -->
+  <script defer src="_static/scripts/bootstrap.js?digest=0790524f97105ba85085"></script>
+<script defer src="_static/scripts/pydata-sphinx-theme.js?digest=0790524f97105ba85085"></script>
+
+  <footer class="bd-footer">
+<div class="bd-footer__inner bd-page-width">
+  
+    <div class="footer-items__start">
+      
+        <div class="footer-item">
+
+  <p class="copyright">
+    
+      © Copyright 2024, Dario Guidotti.
+      <br/>
+    
+  </p>
+</div>
+      
+        <div class="footer-item">
+
+  <p class="sphinx-version">
+    Created using <a href="https://www.sphinx-doc.org/">Sphinx</a> 9.0.4.
+    <br/>
+  </p>
+</div>
+      
+    </div>
+  
+  
+  
+    <div class="footer-items__end">
+      
+        <div class="footer-item">
+<p class="theme-version">
+  <!-- # L10n: Setting the PST URL as an argument as this does not need to be localized -->
+  Built with the <a href="https://pydata-sphinx-theme.readthedocs.io/en/stable/index.html">PyData Sphinx Theme</a> 0.18.0.
+</p></div>
+      
+    </div>
+  
+</div>
+
+  </footer>
+  </body>
+</html>
